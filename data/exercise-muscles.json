@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "notes": "Auto-generated starter mapping. Edit freely. Keys are exact exercise names as they appear in the CSV.",
+  "mapping": {
+    "flat bench": [
+      "chest",
+      "front_delts",
+      "triceps"
+    ],
+    "dumb bench": [
+      "chest",
+      "front_delts",
+      "triceps"
+    ],
+    "chest press": [
+      "chest",
+      "front_delts",
+      "triceps"
+    ],
+    "chest machien": [
+      "chest",
+      "front_delts",
+      "triceps"
+    ],
+    "push up": [
+      "chest",
+      "front_delts",
+      "triceps"
+    ],
+    "incline dumb": [
+      "upper_chest",
+      "chest",
+      "front_delts",
+      "triceps"
+    ],
+    "incline chest": [
+      "upper_chest",
+      "chest",
+      "front_delts",
+      "triceps"
+    ],
+    "incline chest close": [
+      "upper_chest",
+      "triceps",
+      "front_delts"
+    ],
+    "chest fly": [
+      "chest"
+    ],
+    "cable fly": [
+      "chest"
+    ],
+    "row": [
+      "upper_back",
+      "lats",
+      "biceps"
+    ],
+    "t bar": [
+      "upper_back",
+      "lats",
+      "biceps"
+    ],
+    "lomas row": [
+      "upper_back",
+      "lats",
+      "biceps"
+    ],
+    "row next to pec deck": [
+      "upper_back",
+      "lats",
+      "biceps"
+    ],
+    "iso lat": [
+      "lats",
+      "upper_back",
+      "biceps"
+    ],
+    "lat pull down": [
+      "lats",
+      "biceps"
+    ],
+    "pull down close gym": [
+      "lats",
+      "biceps"
+    ],
+    "pull up": [
+      "lats",
+      "upper_back",
+      "biceps"
+    ],
+    "rear delt": [
+      "rear_delts"
+    ],
+    "front delt bar": [
+      "front_delts"
+    ],
+    "shoulder press": [
+      "front_delts",
+      "side_delts",
+      "triceps"
+    ],
+    "shrug": [
+      "traps"
+    ],
+    "hammer curl": [
+      "biceps",
+      "forearms"
+    ],
+    "bar curl": [
+      "biceps"
+    ],
+    "incline curl": [
+      "biceps"
+    ],
+    "reverse curl": [
+      "biceps",
+      "forearms"
+    ],
+    "bicep machine": [
+      "biceps"
+    ],
+    "preacher ucsb": [
+      "biceps"
+    ],
+    "preacher lomas": [
+      "biceps"
+    ],
+    "tri": [
+      "triceps"
+    ],
+    "tri push down": [
+      "triceps"
+    ],
+    "tri away back": [
+      "triceps"
+    ],
+    "tri in machine": [
+      "triceps"
+    ],
+    "tri katana": [
+      "triceps"
+    ],
+    "dip": [
+      "chest",
+      "triceps",
+      "front_delts"
+    ],
+    "dumbbell tri": [
+      "triceps"
+    ],
+    "back squar": [
+      "quads",
+      "glutes",
+      "hamstrings",
+      "lower_back"
+    ],
+    "back squat": [
+      "quads",
+      "glutes",
+      "hamstrings",
+      "lower_back"
+    ],
+    "leg exten": [
+      "quads"
+    ],
+    "leg extension": [
+      "quads"
+    ],
+    "leg rause": [
+      "core"
+    ],
+    "laying ham": [
+      "hamstrings"
+    ],
+    "laying hamstring curl": [
+      "hamstrings"
+    ],
+    "seated ham": [
+      "hamstrings"
+    ],
+    "seated hamstring curl": [
+      "hamstrings"
+    ],
+    "split": [
+      "quads",
+      "glutes"
+    ],
+    "pengalum": [
+      "glutes",
+      "quads"
+    ],
+    "pengalum squat": [
+      "glutes",
+      "quads"
+    ],
+    "seated calf": [
+      "calves"
+    ],
+    "seated calf raise": [
+      "calves"
+    ],
+    "standing calf raise": [
+      "calves"
+    ],
+    "decline crunch": [
+      "core"
+    ],
+    "ab rollout": [
+      "core"
+    ],
+    "dead hang": [
+      "accessories"
+    ],
+    "inline": [
+      "cardio"
+    ],
+    "walk": [
+      "cardio"
+    ],
+    "meditate": [
+      "accessories"
+    ],
+    "read": [
+      "accessories"
+    ],
+    "swim": [
+      "cardio"
+    ],
+    "free": [
+      "cardio"
+    ],
+    "100 free": [
+      "cardio"
+    ],
+    "50 free": [
+      "cardio"
+    ],
+    "200 free": [
+      "cardio"
+    ],
+    "100 b": [
+      "cardio"
+    ],
+    "weight": [
+      "accessories"
+    ],
+    "lat rause": [
+      "side_delts"
+    ],
+    "lat raise cable": [
+      "side_delts"
+    ],
+    "bendy barb fore": [
+      "forearms"
+    ],
+    "bendy upward": [
+      "forearms"
+    ],
+    "bendy up dumb": [
+      "forearms"
+    ],
+    "bendy dumb": [
+      "forearms"
+    ],
+    "bundy dumb": [
+      "forearms"
+    ],
+    "bundy up dumb": [
+      "forearms"
+    ],
+    "knee up": [
+      "core"
+    ],
+    "leg curl": [
+      "hamstrings"
+    ],
+    "seated hamstring": [
+      "hamstrings"
+    ],
+    "lat machine": [
+      "side_delts"
+    ],
+    "gym/track workout": [
+      "cardio"
+    ],
+    "chest fly ": [
+      "chest"
+    ]
+  }
+}
